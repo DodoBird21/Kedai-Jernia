@@ -49,7 +49,7 @@ export default async function Halaman() {
           </ul>
         </section>
       </div>
-      <footer>Dibuat oleh {NAMA}, NIM {NIM}. Tugas Cloud Computing, di-deploy di Vercel.</footer>
+      <footer>Dibuat oleh {NAMA}, NIM {NIM}.</footer>
     </main>
   );
 }
